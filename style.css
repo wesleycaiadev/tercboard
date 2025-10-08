@@ -1,79 +1,67 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Unbounded:wght@200..900&display=swap');
 
-
 *{
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
 }
 
 body{
     height: 100vh;
-    background-color: #0E1014;
-    color: #FFFFFF;
+    box-sizing: border-box;
+    background-color: #000000;
+    color: #F6F6F6;
 }
 
 .cabecalho{
+    margin: 75px 0; 
     display: flex;
     justify-content: space-around;
-    margin: 75px auto;
 }
+
+.apresentacao{
+    display: flex;
+   justify-content: center;
+}
+
 .conteudo{
-
-display: flex;
-align-items: center;
-flex-direction: column;
-padding: 169px auto;
-
+    width: 792px;
+    height: 846px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
 }
 
-h1{
-    font-size: 5.35rem;
-    font-family:"Unbounded", sans-serif ;
-    font-weight: bold;
+.titulo{
+    font-size: 4rem;
     text-align: center;
-    margin-bottom: 24px;
-    
+     font-family: "Unbounded", sans-serif;
+     font-weight: bold;
 }
-
 .titulo_destaque{
-    color: #9747FF ;
+    color: #9747FF;
 }
-p{
+
+.texto{
+    font-size: 1.5rem;
     text-align: center;
-    font-size: 2.00rem;
     font-family: "Poppins", sans-serif;
-  font-weight: 400 ;
-  font-style: normal;
-  font-size: 24px ;
+    font-weight: 400;
+    font-style: normal;
 }
 
 .button{
-font-family: "Poppins", sans-serif;
-  font-weight: 600;
-  font-style: normal;
-  font-size: 24px ;
-  text-decoration: none;
-  border-radius: 36px;
-  background-color:#9747FF ;
-  padding: 24px 48px ;
-  text-align: center;
-  color: #FFFFFF;
-  margin: 40px 0;
+    color: #ffffff;
+    text-align: center;
+    padding: 24px 48px;
+    background-color: #9747FF;
+    border-radius: 36px;
+    text-decoration: none;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 1.5rem;
 }
+
 .button:hover{
     background-color: #8233E8;
-}
-
-
-
-
-
-
-
-@media(max-width:870px){
-    p{
-        width: 648px;
-    }
-
 }
